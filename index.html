@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kerolos Mousa portfolio</title>
+<meta name="description" content="Mechanical engineering portfolio of Kerolos Mousa: 1970 Chevy C10 air suspension, front suspension and supercharged HEMI work, a 3D model and stress study, and experience.">
+<meta property="og:title" content="Kerolos Mousa, mechanical engineering portfolio">
+<meta property="og:description" content="Air suspension, engines, welded steel and the CAD that goes with them.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://kemmah77.github.io/">
+<meta property="og:image" content="https://kemmah77.github.io/engine-open.jpg">
+<style>
+/* Workshop: HEMI orange leads, blue painter's tape labels, bare steel grey */
+@font-face{font-family:Barlow;font-weight:400;src:url(barlow-latin-400-normal.woff2)}
+@font-face{font-family:Barlow;font-weight:600;src:url(barlow-latin-600-normal.woff2)}
+@font-face{font-family:"Barlow Condensed";font-weight:700;src:url(barlow-condensed-latin-700-normal.woff2)}
+@font-face{font-family:"Permanent Marker";src:url(permanent-marker-latin-400-normal.woff2)}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#15181b);--ink:light-dark(#16191c,#eef0f1);--soft:light-dark(#50575e,#aab1b7);--steel:light-dark(#e6e9eb,#22272b);--line:light-dark(#c9ced2,#3a4147);--hemi:#bf3d17;--tape:#1c56cc}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:700;line-height:1.05;margin:0;text-wrap:balance}
+h2{font-size:clamp(34px,5vw,50px)}h3{font-size:26px}p{margin:0;max-width:62ch}img,video{display:block;width:100%;height:auto}figure{margin:0}
+a{color:inherit;text-underline-offset:4px}a:focus-visible{outline:3px solid var(--tape);outline-offset:3px}
+.band{padding:clamp(44px,6vw,84px) max(5vw,16px)}.in{max-width:1180px;margin:auto}
+.tape{display:inline-block;background:var(--tape);color:#fff;font:15px/1.25 "Permanent Marker",cursive;padding:7px 14px;rotate:-1.5deg;clip-path:polygon(0 0,2% 14%,0 30%,2% 48%,0 66%,2% 84%,0 100%,100% 100%,98% 82%,100% 64%,98% 46%,100% 28%,98% 12%,100% 0)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--hemi);color:#fff;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);min-height:min(88vh,760px)}
+.hero .txt{padding:22px max(4vw,16px) 40px max(5vw,16px);display:flex;flex-direction:column;justify-content:space-between;gap:36px}
+.hero nav{display:flex;flex-wrap:wrap;gap:4px 22px}.hero nav a{padding:10px 0;text-decoration:none;font-weight:600}.hero nav a:hover{text-decoration:underline}
+.hero h1{font-size:clamp(46px,7.4vw,92px);line-height:.95}.hero p{font-size:clamp(18px,1.7vw,21px);margin-top:20px;max-width:38ch}
+.hero ul{list-style:none;margin:0;padding:18px 0 0;border-top:1px solid #ffffff80;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 24px;font-weight:600}
+.hero .pic{position:relative;overflow:hidden}.hero .pic img{position:absolute;inset:0;height:100%;object-fit:cover;object-position:50% 45%}
+.hero .tape{position:absolute;left:20px;bottom:22px}
+@media(max-width:680px){.hero{grid-template-columns:minmax(0,1fr)}.hero .pic{height:62vw;min-height:250px}}
+</style>
+<header class="hero">
+  <div class="txt">
+    <nav aria-label="Sections"><a href="#air">Air suspension</a><a href="#front">Front end</a><a href="#engine">Engine</a><a href="#work">Experience</a><a href="#contact">Contact</a></nav>
+    <div>
+      <h1>Kerolos Mousa</h1>
+      <p>Mechanical engineering student at Tennessee Tech. I like the hands-on side of the job: suspension, engines, welded steel, and the CAD that goes with them.</p>
+    </div>
+    <ul><li>BSME, expected May 2028</li><li>SOLIDWORKS Associate (CSWA)</li><li>GPA 3.3</li><li>OSHA 30 and CAPM</li></ul>
+  </div>
+  <div class="pic"><img src="engine-open.jpg" alt="Supercharged HEMI V8 with the supercharger removed, showing orange valve covers and open intake ports"><span class="tape">Supercharger off, ports open</span></div>
+</header>
+
+<style>
+.air .top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,360px);gap:clamp(28px,5vw,72px);align-items:center}
+.air .top p{margin-top:18px}.air video{background:#000;max-height:640px;object-fit:cover}.air .vid{position:relative}.air .vid .tape{position:absolute;top:16px;left:-10px}
+.cmp{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(12px,2vw,24px);margin-top:clamp(36px,5vw,64px)}
+.lab{position:relative}.lab b{position:absolute;background:var(--tape);color:#fff;font:600 14px/1.2 Barlow,sans-serif;padding:5px 9px;translate:-50% -50%;white-space:nowrap}
+.cap{margin-top:12px;color:var(--soft);font-size:16px}
+@media(max-width:680px){.air .top,.cmp{grid-template-columns:minmax(0,1fr)}.air .vid{max-width:340px}}
+</style>
+<section class="band air" id="air"><div class="in">
+  <div class="top">
+    <div>
+      <h2>1970 Chevy C10 on air suspension</h2>
+      <p>I put my 1970 C10 on air bags. At the rear, the frame steps up over the axle and steel plates carry one bag on each side, so the axle has room to move up into the frame when the air is let out.</p>
+      <p>Cross tubes tie the two sides together and hold up the air tank. With the springs gone, an adjustable track bar runs from the frame to the axle to keep it centered. Its brackets and the link brackets are gusseted.</p>
+      <p>The video shows it going up and back down with the bed off.</p>
+    </div>
+    <figure class="vid"><video src="airbags.mp4" poster="poster.jpg" controls muted loop playsinline preload="metadata" aria-label="Rear of the truck frame rising and lowering on its air bags"></video><span class="tape">Up and back down</span></figure>
+  </div>
+  <div class="cmp">
+    <figure><div class="lab"><img src="aired-down.jpg" alt="Frame lowered, with the axle housing close under the cross tube and the track bar at an angle"><b style="left:42%;top:15%">Air tank</b><b style="left:24%;top:64%">Track bar, angled</b><b style="left:36%;top:51%">Axle, up in the frame</b></div>
+      <figcaption class="cap"><strong>Aired down.</strong> The bags flatten and the axle sits up between the rails.</figcaption></figure>
+    <figure><div class="lab"><img src="aired-up.jpg" alt="Frame raised, with both air bags extended and the track bar nearly level"><b style="left:26%;top:45%">Air bag</b><b style="left:66%;top:35%">Bag plate</b><b style="left:81%;top:52%">Stepped frame</b><b style="left:44%;top:62%">Track bar, near level</b><b style="left:80%;top:25%">Valves and gauge</b></div>
+      <figcaption class="cap"><strong>Aired up.</strong> The bags extend and push the frame away from the axle.</figcaption></figure>
+  </div>
+</div></section>
+
+<style>
+.cad{background:#e6e9eb;color:#16191c;color-scheme:light}.cad .in{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:clamp(24px,4vw,60px);align-items:center}
+.cad img{mix-blend-mode:multiply}.cad p{margin-top:16px}.cad .note{font-size:16px;color:#50575e}
+@media(max-width:680px){.cad .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band cad" id="model"><div class="in">
+  <img src="model.jpg" alt="3D model of the stepped rear frame with air bags, bag plates, cross tubes, air tank, axle and track bar">
+  <div>
+    <h2>3D model of the rear frame</h2>
+    <p>The same assembly as the video: stepped frame, bag plates, cross tubes, tank, axle and track bar.</p>
+    <p class="note">Modeled after the build, with AI help. Sizes are typical for a classic half-ton truck, not measured on mine.</p>
+  </div>
+</div></section>
+
+<style>
+.fea{background:#e6e9eb;color:#16191c;color-scheme:light;padding-top:0}.fea p{margin-top:14px}.fea img{mix-blend-mode:multiply}
+.fea .two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(12px,2vw,28px);margin-top:30px}.fea .two strong{display:block;font-size:18px;margin-bottom:6px}
+.key{display:grid;grid-template-columns:repeat(13,1fr);height:14px;margin-top:20px;max-width:520px}.keyt{display:flex;justify-content:space-between;max-width:520px;font-size:14px;margin-top:4px}
+.bars{margin:38px 0 0;display:grid;gap:12px}.bars>div{display:grid;grid-template-columns:230px minmax(0,1fr);gap:16px;align-items:center}.bars dd{margin:0;display:flex;align-items:center;gap:10px;font-weight:600;white-space:nowrap}.bars i{display:block;height:26px;background:#9aa3aa;flex:none}.bars .hot i{background:#bf3d17}
+.fea .note{font-size:16px;color:#50575e;margin-top:26px;max-width:80ch}
+@media(max-width:680px){.fea .two{grid-template-columns:minmax(0,1fr)}.bars>div{grid-template-columns:minmax(0,1fr);gap:4px}}
+</style>
+<section class="band fea" id="stress"><div class="in">
+  <h2>Finding the weak spot in a 3 g bump</h2>
+  <p>This study pushes both bags up at three times the resting load, 2,274 lb each. The bag plates are welded along one side, so they bend like a shelf and a wide area goes past yield. A gusset under the unsupported front edge takes most of that away.</p>
+  <div class="two">
+    <figure><strong>1/4 in plate, gusset at the rear only</strong><img src="stress-before.jpg" alt="Stress map with dark red areas past yield across both bag plates"></figure>
+    <figure><strong>Same plate with a front gusset added</strong><img src="stress-gusset.jpg" alt="Stress map after adding a front gusset, with the bag plates mostly green and yellow"></figure>
+  </div>
+  <div class="key" aria-hidden="true"><span style="background:#30123b"></span><span style="background:#4454c3"></span><span style="background:#448ffe"></span><span style="background:#20c7df"></span><span style="background:#2aefa1"></span><span style="background:#7dff56"></span><span style="background:#c1f334"></span><span style="background:#f1cb3a"></span><span style="background:#fe9029"></span><span style="background:#ea4e0d"></span><span style="background:#be2102"></span><span style="background:#7a0403"></span><span style="background:#5a0010"></span></div><div class="keyt"><span>0 ksi</span><span>18</span><span>36, A36 yield</span></div>
+  <h3 style="margin-top:44px">Steel surface past yield at 3 g</h3>
+  <dl class="bars" style="margin-top:16px"><div class="hot"><dt>As modeled</dt><dd><i style="width:78.0%"></i>43 sq in</dd></div><div class=""><dt>3/8 in plate</dt><dd><i style="width:6.5%"></i>3.6 sq in</dd></div><div class=""><dt>Front gusset</dt><dd><i style="width:3.1%"></i>1.8 sq in</dd></div><div class=""><dt>Both changes</dt><dd><i style="width:1.6%"></i>0.9 sq in</dd></div></dl>
+  <p class="note">At the truck’s resting load, the version with both changes reaches an estimated safety factor of 1.7, above the 1.5 target. None of the four reached 1.5 at 3 g. With the front gusset in, the highest stress moves to the sharp inside corners of the frame step, so that’s the next area to work on. Linear static study made with AI help, on typical sizes and an unloaded rear axle weight of 1,516 lb. It doesn’t cover welds or fatigue, and it isn’t a check of my actual truck.</p>
+</div></section>
+
+<style>
+.front .g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:clamp(20px,3vw,44px);align-items:end}
+.front .big img{aspect-ratio:4/5;object-fit:cover}.front .side{display:grid;gap:26px}.front .side p+p{margin-top:14px}.front h2{margin-bottom:18px}
+@media(max-width:680px){.front .g{grid-template-columns:minmax(0,1fr)}.front .side{order:-1}}
+</style>
+<section class="band front" id="front"><div class="in g">
+  <figure class="big"><img src="spindle.jpg" alt="New black spindle with caliper mounts bolted to an original rusty upper control arm, with an air bag behind it"><figcaption class="cap">New spindle on the original upper arm. The red cap protects the bearing surface until the hub goes on.</figcaption></figure>
+  <div class="side">
+    <div><h2>Front suspension rebuild</h2>
+      <p>A new spindle with the disc brake caliper mounts built in, fitted to the original upper control arm, with an air bag where the coil spring would sit.</p>
+      <p>The fender came off first to get to everything.</p></div>
+    <figure><img src="front.jpg" alt="Front corner of the vehicle with the fender removed, a five-spoke wheel in place and the old hub on the floor"><figcaption class="cap">Fender off and wheel in place, with the old brake and hub parts on the floor.</figcaption></figure>
+  </div>
+</div></section>
+
+<style>
+.eng{background:var(--hemi);color:#fff}.eng p{margin-top:16px}.eng ol{list-style:none;margin:36px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,2vw,24px)}
+.eng img{aspect-ratio:3/4;object-fit:cover}.eng li>div{margin-top:-18px;position:relative;padding-left:10px}.eng li p{font-size:16px;margin-top:12px}
+@media(max-width:680px){.eng ol{grid-template-columns:minmax(0,1fr);gap:32px}}
+</style>
+<section class="band eng" id="engine"><div class="in">
+  <h2>Taking the supercharger off a HEMI</h2>
+  <p>This is a supercharged SRT HEMI V8, opened up from the supercharger lid down to the intake ports. On a job with this many fasteners and connectors, keeping track of them matters as much as the wrenching.</p>
+  <ol>
+    <li><img src="engine-done.jpg" alt="Complete supercharged HEMI engine with ribbed silver supercharger lid"><div><span class="tape">In place</span><p>The supercharger sits in the valley between the cylinder heads.</p></div></li>
+    <li><img src="supercharger.jpg" alt="Supercharger with its lid off, and bolts pushed through a marked cardboard sheet beside it"><div><span class="tape">Lid off</span><p>The two intercooler cores are exposed. Each bolt is pushed through a cardboard sheet, marked “Back”, in the position it came from.</p></div></li>
+    <li><img src="engine-open.jpg" alt="Engine with the supercharger removed, intake ports open and connectors tagged with blue tape"><div><span class="tape">Supercharger out</span><p>All eight intake ports are open. The connectors are tagged with blue tape so each goes back where it belongs.</p></div></li>
+  </ol>
+</div></section>
+
+<style>
+.work dl{margin:30px 0 0;display:grid}.work dl>div{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:6px 40px;padding:22px 0;border-top:1px solid var(--line)}
+.work dt span{display:block;color:var(--soft);font-size:16px;margin-top:4px}.work dd{margin:0;max-width:64ch}
+@media(max-width:680px){.work dl>div{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band work" id="work"><div class="in">
+  <h2>Experience</h2>
+  <dl>
+    <div><dt><h3>Salas O’Brien</h3><span>Mechanical engineering intern, May 2026 to present</span></dt><dd>HVAC design for hospitals, data centers and industrial buildings in Revit, AutoCAD and Excel. I’ve checked more than 50 contractor submittals against project specifications.</dd></div>
+    <div><dt><h3>Climb Works</h3><span>Mechanical engineering technician, Jun 2025 to Jan 2026</span></dt><dd>Modeled zipline and coaster prototypes in SolidWorks and made the drawings and bills of materials to build them. Ran structural checks in ANSYS and Inventor, then welded and installed with the shop team.</dd></div>
+    <div><dt><h3>Mazda RX-8 build</h3><span>Personal project, Jul 2024 to Aug 2025</span></dt><dd>Designed chassis reinforcements and roll cage parts in SolidWorks and AutoCAD and fabricated them. Used telemetry in Excel to make laps more consistent.</dd></div>
+    <div><dt><h3>Discount Tire</h3><span>Crew chief, May 2022 to Aug 2024</span></dt><dd>Led a crew of five or more technicians, trained new hires, and worked to torque specs every day.</dd></div>
+    <div><dt><h3>Tools</h3></dt><dd>SolidWorks, Inventor, AutoCAD, Revit, ANSYS, Excel, Studio 5000, FactoryTalk, Bluebeam, welding and fabrication.</dd></div>
+  </dl>
+</div></section>
+
+<style>
+.end{background:var(--steel)}.end a.m{display:inline-block;font:700 clamp(26px,4.6vw,48px)/1.1 "Barlow Condensed","Arial Narrow",sans-serif;margin-top:18px;padding:6px 0;overflow-wrap:anywhere}.end p{margin-top:14px;color:var(--soft)}
+</style>
+<footer class="band end" id="contact"><div class="in">
+  <h2>Looking for a Summer 2027 internship</h2>
+  <a class="m" href="mailto:kerolos00023@gmail.com">kerolos00023@gmail.com</a>
+  <p>Nashville, Tennessee</p>
+</div></footer>
+</body>
+</html>
